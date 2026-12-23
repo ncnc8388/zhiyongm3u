@@ -106,13 +106,13 @@ http://118.248.155.235:8889/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://118.248.155.235:8889/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://118.251.63.112:8888/udp/239.76.253.134:9000
+http://118.251.63.18:8888/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://118.251.63.112:8888/udp/239.76.246.134:1234
+http://118.251.63.18:8888/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://175.15.15.110:4022/udp/239.76.253.134:9000
+http://175.15.15.165:4022/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://175.15.15.110:4022/udp/239.76.246.134:1234
+http://175.15.15.165:4022/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://220.169.100.41:10087/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
@@ -122,15 +122,15 @@ http://220.169.109.72:802/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://220.169.109.72:802/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.69.183:8188/udp/239.76.253.134:9000
+http://58.46.70.135:8188/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.69.183:8188/udp/239.76.246.134:1234
+http://58.46.70.135:8188/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://171.213.172.253:8123/udp/239.94.2.51:5140
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://171.213.172.253:8123/udp/239.94.2.52:5140
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
-http://110.178.145.230:8188/udp/239.1.1.126:8126
+http://110.178.145.100:8188/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
 http://223.10.164.163:8459/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
@@ -154,7 +154,7 @@ http://111.227.173.10:4022/rtp/239.254.201.3:5227
 #EXTINF:-1 tvg-name="凤凰卫视资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="卫视频道",凤凰卫视资讯台
 http://111.227.202.189:4022/rtp/239.254.201.3:5227
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://110.178.145.230:8188/udp/239.1.1.127:8127
+http://110.178.145.100:8188/udp/239.1.1.127:8127
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://223.10.164.163:8459/udp/239.1.1.127:8127
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -166,13 +166,13 @@ http://118.248.155.235:8889/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://118.248.155.235:8889/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://118.251.63.112:8888/udp/239.76.253.135:9000
+http://118.251.63.18:8888/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://118.251.63.112:8888/udp/239.76.246.135:1234
+http://118.251.63.18:8888/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://175.15.15.110:4022/udp/239.76.253.135:9000
+http://175.15.15.165:4022/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://175.15.15.110:4022/udp/239.76.246.135:1234
+http://175.15.15.165:4022/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://220.169.100.41:10087/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -182,9 +182,9 @@ http://220.169.109.72:802/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://220.169.109.72:802/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.69.183:8188/udp/239.76.253.135:9000
+http://58.46.70.135:8188/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.69.183:8188/udp/239.76.246.135:1234
+http://58.46.70.135:8188/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://171.213.172.253:8123/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -201,62 +201,58 @@ http://ncncha.cloudns.ch:9977/play?id=HvWkyIEZndI&quality=720p
 http://ncncha.cloudns.ch:9977/play?id=798uBo4rvWA&quality=720p
 #EXTINF:-1 tvg-name=" 中天新聞" tvg-logo="https://live.fanmingming.cn/tv/ 中天新聞.png" group-title="youtube", 中天新聞
 http://ncncha.cloudns.ch:9977/play?id=vr3XyVCR4T0&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223.png" group-title="youtube",youtube [LIVE] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223
-http://ncncha.cloudns.ch:9977/play?id=rGjHE1__iTg&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】國台辦談特朗普涉台表態：民進黨當局應認清形勢｜民主黨擬傳喚赫格塞思作證伊戰｜俄軍72小時激戰攻克重鎮奧列霍沃｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】國台辦談特朗普涉台表態：民進黨當局應認清形勢｜民主黨擬傳喚赫格塞思作證伊戰｜俄軍72小時激戰攻克重鎮奧列霍沃｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】國台辦談特朗普涉台表態：民進黨當局應認清形勢｜民主黨擬傳喚赫格塞思作證伊戰｜俄軍72小時激戰攻克重鎮奧列霍沃｜24-hour live news｜24小时直播间#鳳凰衛視
+#EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】特朗普質疑芯片管制法案 尚未明確是否簽署｜美防長傳鼓吹以色列趕在美國會換屆前對伊動手｜俄聖誕節停火前再襲基輔｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】特朗普質疑芯片管制法案 尚未明確是否簽署｜美防長傳鼓吹以色列趕在美國會換屆前對伊動手｜俄聖誕節停火前再襲基輔｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】特朗普質疑芯片管制法案 尚未明確是否簽署｜美防長傳鼓吹以色列趕在美國會換屆前對伊動手｜俄聖誕節停火前再襲基輔｜24-hour live news｜24小时直播间#鳳凰衛視
 http://ncncha.cloudns.ch:9977/play?id=Ry--eMIjYLQ&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬&quot;最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦&quot;正義守夜抗議&quot;｜何織羽簡至豪報新聞20261223@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬&quot;最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦&quot;正義守夜抗議&quot;｜何織羽簡至豪報新聞20261223@中天新聞CtiNews.png" group-title="youtube",youtube [LIVE] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬&quot;最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦&quot;正義守夜抗議&quot;｜何織羽簡至豪報新聞20261223@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=s1wXCfwnUc8&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 🔴LIVE：2026.12.23 新聞大白話【14:00全球開播】" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴LIVE：2026.12.23 新聞大白話【14:00全球開播】.png" group-title="youtube",youtube [LIVE] 🔴LIVE：2026.12.23 新聞大白話【14:00全球開播】
-http://ncncha.cloudns.ch:9977/play?id=aijQxj5N6_w&quality=720p
+#EXTINF:-1 tvg-name="youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／韓國瑜、陳水扁世紀破冰！亮哥驚這點「賴清德輸太多」／把握2天回暖飆28度！耶誕節強冷氣團襲台　#新聞大白話 #少康戰情室 #國民大會 #國民開小會" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／韓國瑜、陳水扁世紀破冰！亮哥驚這點「賴清德輸太多」／把握2天回暖飆28度！耶誕節強冷氣團襲台　#新聞大白話 #少康戰情室 #國民大會 #國民開小會.png" group-title="youtube",youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／韓國瑜、陳水扁世紀破冰！亮哥驚這點「賴清德輸太多」／把握2天回暖飆28度！耶誕節強冷氣團襲台　#新聞大白話 #少康戰情室 #國民大會 #國民開小會
+http://ncncha.cloudns.ch:9977/play?id=Cb5MRzy0aiQ&quality=720p
+#EXTINF:-1 tvg-name="youtube [VOD] 「我100％回來了」黃仁勳復職後首受訪！打破沉默認「供應鏈下游有漏洞」拋改革：透過行動重建信任！【#大白話說新聞】#黃仁勳 #輝達 #供應鏈 #晶片法案" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 「我100％回來了」黃仁勳復職後首受訪！打破沉默認「供應鏈下游有漏洞」拋改革：透過行動重建信任！【#大白話說新聞】#黃仁勳 #輝達 #供應鏈 #晶片法案.png" group-title="youtube",youtube [VOD] 「我100％回來了」黃仁勳復職後首受訪！打破沉默認「供應鏈下游有漏洞」拋改革：透過行動重建信任！【#大白話說新聞】#黃仁勳 #輝達 #供應鏈 #晶片法案
+http://ncncha.cloudns.ch:9977/play?id=CMGOFI6O1y4&quality=360p
 #EXTINF:-1 tvg-name="youtube [VOD] 【#完整版不間斷】盧秀燕3會黃國昌否認談2028　地方合作能累積總統大選互信？ #少康戰情室 20261223" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#完整版不間斷】盧秀燕3會黃國昌否認談2028　地方合作能累積總統大選互信？ #少康戰情室 20261223.png" group-title="youtube",youtube [VOD] 【#完整版不間斷】盧秀燕3會黃國昌否認談2028　地方合作能累積總統大選互信？ #少康戰情室 20261223
 http://ncncha.cloudns.ch:9977/play?id=X0oBmquFsCE&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【#少康大人物】江和樹：藍只她沒騙過我們　黃國昌爆盧秀燕談議長合市黨部卡關？ 20261222｜#柯志恩 #蘭萱" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#少康大人物】江和樹：藍只她沒騙過我們　黃國昌爆盧秀燕談議長合市黨部卡關？ 20261222｜#柯志恩 #蘭萱.png" group-title="youtube",youtube [VOD] 【#少康大人物】江和樹：藍只她沒騙過我們　黃國昌爆盧秀燕談議長合市黨部卡關？ 20261222｜#柯志恩 #蘭萱
-http://ncncha.cloudns.ch:9977/play?id=r-ULecsrElU&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【#少康大人物】鄭麗文稱「從小就愛自我檢討」　2028提名雜音未歇敗選檢討還要等？ 20261222｜#沈富雄 #黃暐瀚" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#少康大人物】鄭麗文稱「從小就愛自我檢討」　2028提名雜音未歇敗選檢討還要等？ 20261222｜#沈富雄 #黃暐瀚.png" group-title="youtube",youtube [VOD] 【#少康大人物】鄭麗文稱「從小就愛自我檢討」　2028提名雜音未歇敗選檢討還要等？ 20261222｜#沈富雄 #黃暐瀚
-http://ncncha.cloudns.ch:9977/play?id=kDk_3hyOiMo&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播 #LIVE】賴清德總統主持將官晉任 李天龍.李慶然升上將 20261223@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播 #LIVE】賴清德總統主持將官晉任 李天龍.李慶然升上將 20261223@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【中天直播 #LIVE】賴清德總統主持將官晉任 李天龍.李慶然升上將 20261223@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=89l-KrwkgEM&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播#LIVE】法院改判無期徒刑惹民怨!聲援殉職員警 號召千人路過台南高分院現場 20261223 @ctinews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播#LIVE】法院改判無期徒刑惹民怨!聲援殉職員警 號召千人路過台南高分院現場 20261223 @ctinews.png" group-title="youtube",youtube [VOD] 【中天直播#LIVE】法院改判無期徒刑惹民怨!聲援殉職員警 號召千人路過台南高分院現場 20261223 @ctinews
-http://ncncha.cloudns.ch:9977/play?id=FNygl06dV9E&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223.png" group-title="youtube",youtube [VOD] 【政治一點明】質疑法官誤讀憲判8號例示當門檻 殺兩人不算、三人以上才算多人？鄭麗文到宜蘭出席選後檢討會 痛罵吃裡扒外破壞團結必祭黨紀？ #樊啓明 #吳宗憲 20261223
-http://ncncha.cloudns.ch:9977/play?id=rGjHE1__iTg&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】京成電鐵出軌車廂傾斜5傷 波及成田機場聯外交通 20261223" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】京成電鐵出軌車廂傾斜5傷 波及成田機場聯外交通 20261223.png" group-title="youtube",youtube [VOD] 【每日必看】京成電鐵出軌車廂傾斜5傷 波及成田機場聯外交通 20261223
-http://ncncha.cloudns.ch:9977/play?id=KrXw3ewcvrg&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】川普暫不打伊朗! 擬砍以色列千億軍援:他們不需要了｜川普才剛預告古巴將有大事 美軍證實:加勒比海軍演 20261223" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】川普暫不打伊朗! 擬砍以色列千億軍援:他們不需要了｜川普才剛預告古巴將有大事 美軍證實:加勒比海軍演 20261223.png" group-title="youtube",youtube [VOD] 【每日必看】川普暫不打伊朗! 擬砍以色列千億軍援:他們不需要了｜川普才剛預告古巴將有大事 美軍證實:加勒比海軍演 20261223
-http://ncncha.cloudns.ch:9977/play?id=dULu4oBY9Sg&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜史上最快公開見面會！神舟二十三號乘組返回地球24天後首度亮相！張志遠、黎家盈、巴基斯坦航天員穆罕默德·齊尚·阿里出席中外記者見面會｜#鳳凰衛視 #神舟二十三" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜史上最快公開見面會！神舟二十三號乘組返回地球24天後首度亮相！張志遠、黎家盈、巴基斯坦航天員穆罕默德·齊尚·阿里出席中外記者見面會｜#鳳凰衛視 #神舟二十三.png" group-title="youtube",youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜史上最快公開見面會！神舟二十三號乘組返回地球24天後首度亮相！張志遠、黎家盈、巴基斯坦航天員穆罕默德·齊尚·阿里出席中外記者見面會｜#鳳凰衛視 #神舟二十三
-http://ncncha.cloudns.ch:9977/play?id=QOMk3-OBuxY&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬"最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦"正義守夜抗議"｜何織羽簡至豪報新聞20261223@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬"最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦"正義守夜抗議"｜何織羽簡至豪報新聞20261223@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【🔴LIVE直播中】將任新北副市長張麗善回應了 普發一萬"最快入袋日期曝 曹警家屬:二審把我們打入地獄 凶嫌逃死藍白辦"正義守夜抗議"｜何織羽簡至豪報新聞20261223@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=s1wXCfwnUc8&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 中醫名家大講堂｜廚房常見的食用油 竟比保濕霜還護膚 #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #皮膚癢" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 中醫名家大講堂｜廚房常見的食用油 竟比保濕霜還護膚 #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #皮膚癢.png" group-title="youtube",youtube [VOD] 中醫名家大講堂｜廚房常見的食用油 竟比保濕霜還護膚 #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #皮膚癢
-http://ncncha.cloudns.ch:9977/play?id=cOcwtQmc_5Q&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 出海π｜香港浸會大學教授：AI智能體正在展現類人思維 企業需要重新認識AI的能力與邊界 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 出海π｜香港浸會大學教授：AI智能體正在展現類人思維 企業需要重新認識AI的能力與邊界 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 出海π｜香港浸會大學教授：AI智能體正在展現類人思維 企業需要重新認識AI的能力與邊界 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=-JxygO1mK_w&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 北韓對日本軍事妄動發警告 外軍抵近遼寧艦曝交鋒畫面【#新聞大白話】20261223-4│#賴岳謙 #黃征輝 #李勝峰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 北韓對日本軍事妄動發警告 外軍抵近遼寧艦曝交鋒畫面【#新聞大白話】20261223-4│#賴岳謙 #黃征輝 #李勝峰.png" group-title="youtube",youtube [VOD] 北韓對日本軍事妄動發警告 外軍抵近遼寧艦曝交鋒畫面【#新聞大白話】20261223-4│#賴岳謙 #黃征輝 #李勝峰
-http://ncncha.cloudns.ch:9977/play?id=DGlEz7-xQfI&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 國民黨團持續逼宮 鄭麗文主持中常會｜LIVE" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 國民黨團持續逼宮 鄭麗文主持中常會｜LIVE.png" group-title="youtube",youtube [VOD] 國民黨團持續逼宮 鄭麗文主持中常會｜LIVE
-http://ncncha.cloudns.ch:9977/play?id=u7A-oChl9-s&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 王老吉自然禾方天然植物養生水新品發佈，釋放三個關鍵信號：健康日常化、競爭邏輯換軌、行業信任證據化 #鳳凰衛視 #自然禾方 #王老吉 #養生水 #健康消費" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 王老吉自然禾方天然植物養生水新品發佈，釋放三個關鍵信號：健康日常化、競爭邏輯換軌、行業信任證據化 #鳳凰衛視 #自然禾方 #王老吉 #養生水 #健康消費.png" group-title="youtube",youtube [VOD] 王老吉自然禾方天然植物養生水新品發佈，釋放三個關鍵信號：健康日常化、競爭邏輯換軌、行業信任證據化 #鳳凰衛視 #自然禾方 #王老吉 #養生水 #健康消費
-http://ncncha.cloudns.ch:9977/play?id=7Rml770P2sI&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 移工擺爛落跑!雇主火大! 仲介撒手不管對話曝光 #shorts" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 移工擺爛落跑!雇主火大! 仲介撒手不管對話曝光 #shorts.png" group-title="youtube",youtube [VOD] 移工擺爛落跑!雇主火大! 仲介撒手不管對話曝光 #shorts
-http://ncncha.cloudns.ch:9977/play?id=_4LSCJinxzk&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 第21屆‧2026愛心獎頒獎典禮！七位得獎者齊聚盛典 傳遞公益力量 讓愛心水滴匯流成海｜#鳳凰衛視 #第21屆2026愛心獎頒獎典禮" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 第21屆‧2026愛心獎頒獎典禮！七位得獎者齊聚盛典 傳遞公益力量 讓愛心水滴匯流成海｜#鳳凰衛視 #第21屆2026愛心獎頒獎典禮.png" group-title="youtube",youtube [VOD] 第21屆‧2026愛心獎頒獎典禮！七位得獎者齊聚盛典 傳遞公益力量 讓愛心水滴匯流成海｜#鳳凰衛視 #第21屆2026愛心獎頒獎典禮
-http://ncncha.cloudns.ch:9977/play?id=SafmGKoH17g&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 網問賴清德也配說禮運大同？ 奧美拿賴政府標案金額公開【#新聞大白話】20261223-3│#李永萍 #張斯綱 #董智森" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 網問賴清德也配說禮運大同？ 奧美拿賴政府標案金額公開【#新聞大白話】20261223-3│#李永萍 #張斯綱 #董智森.png" group-title="youtube",youtube [VOD] 網問賴清德也配說禮運大同？ 奧美拿賴政府標案金額公開【#新聞大白話】20261223-3│#李永萍 #張斯綱 #董智森
-http://ncncha.cloudns.ch:9977/play?id=6YdZtR9zOtA&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 賴清德被議員當面激怒臭臉？ 台中新潮流開價要吃乾抹淨？【#新聞大白話】20261223-2│#李永萍 #張斯綱 #董智森" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 賴清德被議員當面激怒臭臉？ 台中新潮流開價要吃乾抹淨？【#新聞大白話】20261223-2│#李永萍 #張斯綱 #董智森.png" group-title="youtube",youtube [VOD] 賴清德被議員當面激怒臭臉？ 台中新潮流開價要吃乾抹淨？【#新聞大白話】20261223-2│#李永萍 #張斯綱 #董智森
-http://ncncha.cloudns.ch:9977/play?id=OPmyxANB51k&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 賴清德青鳥辱罵被殺警二姊 高雄惡鄰殺夫妻要5歲童作證【#新聞大白話】20261223-1│#李永萍 #張斯綱 #董智森" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 賴清德青鳥辱罵被殺警二姊 高雄惡鄰殺夫妻要5歲童作證【#新聞大白話】20261223-1│#李永萍 #張斯綱 #董智森.png" group-title="youtube",youtube [VOD] 賴清德青鳥辱罵被殺警二姊 高雄惡鄰殺夫妻要5歲童作證【#新聞大白話】20261223-1│#李永萍 #張斯綱 #董智森
-http://ncncha.cloudns.ch:9977/play?id=poFwZ3593G0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 輝達晶片真成走私軍火 伊朗無人機上發現輝達晶片 日本沒稀土還想賣軍武？北韓發「進入備戰」警告" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 輝達晶片真成走私軍火 伊朗無人機上發現輝達晶片 日本沒稀土還想賣軍武？北韓發「進入備戰」警告.png" group-title="youtube",youtube [VOD] 輝達晶片真成走私軍火 伊朗無人機上發現輝達晶片 日本沒稀土還想賣軍武？北韓發「進入備戰」警告
-http://ncncha.cloudns.ch:9977/play?id=Z3jUOsnWI0g&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 陸半導體業新聲明反制美國 稱不要對美再抱有任何幻想【#新聞大白話】20261223-5│#賴岳謙 #黃征輝 #李勝峰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 陸半導體業新聲明反制美國 稱不要對美再抱有任何幻想【#新聞大白話】20261223-5│#賴岳謙 #黃征輝 #李勝峰.png" group-title="youtube",youtube [VOD] 陸半導體業新聲明反制美國 稱不要對美再抱有任何幻想【#新聞大白話】20261223-5│#賴岳謙 #黃征輝 #李勝峰
-http://ncncha.cloudns.ch:9977/play?id=xONdWYIAUC0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 馮德萊恩沒有訪華邀請急了？ 川普撂話以色列別來要錢了？【#新聞大白話】20261223-6│#賴岳謙 #黃征輝 #李勝峰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 馮德萊恩沒有訪華邀請急了？ 川普撂話以色列別來要錢了？【#新聞大白話】20261223-6│#賴岳謙 #黃征輝 #李勝峰.png" group-title="youtube",youtube [VOD] 馮德萊恩沒有訪華邀請急了？ 川普撂話以色列別來要錢了？【#新聞大白話】20261223-6│#賴岳謙 #黃征輝 #李勝峰
-http://ncncha.cloudns.ch:9977/play?id=8Pl5JsWN88o&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 🚀創歷史只差一步❗️美“星艦”第16次試飛首次實現新型助推器捕獲回收 22.5個小時後星艦飛船將嘗試由機械臂回收🤩 #鳳凰衛視 #SpaceX #星艦" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 🚀創歷史只差一步❗️美“星艦”第16次試飛首次實現新型助推器捕獲回收 22.5個小時後星艦飛船將嘗試由機械臂回收🤩 #鳳凰衛視 #SpaceX #星艦.png" group-title="youtube",youtube [VOD] 🚀創歷史只差一步❗️美“星艦”第16次試飛首次實現新型助推器捕獲回收 22.5個小時後星艦飛船將嘗試由機械臂回收🤩 #鳳凰衛視 #SpaceX #星艦
-http://ncncha.cloudns.ch:9977/play?id=cNcTbADRnwo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【#精選】美眾院「331:0封堵中國晶片」川普不敢跟？！賴岳謙酸馮德萊恩「不要演戲了」：親美崇美怕美愛美舔美！【#新聞大白話】#賴岳謙 #川普 #馮德萊恩 #AI晶片" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#精選】美眾院「331:0封堵中國晶片」川普不敢跟？！賴岳謙酸馮德萊恩「不要演戲了」：親美崇美怕美愛美舔美！【#新聞大白話】#賴岳謙 #川普 #馮德萊恩 #AI晶片.png" group-title="youtube",youtube [VOD] 【#精選】美眾院「331:0封堵中國晶片」川普不敢跟？！賴岳謙酸馮德萊恩「不要演戲了」：親美崇美怕美愛美舔美！【#新聞大白話】#賴岳謙 #川普 #馮德萊恩 #AI晶片
+http://ncncha.cloudns.ch:9977/play?id=KvotX-8pMQU&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】中方表態反制美國 馮德萊恩訪華沒門？【#新聞大白話】20261223 #中國 #美國 #馮德萊恩" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】中方表態反制美國 馮德萊恩訪華沒門？【#新聞大白話】20261223 #中國 #美國 #馮德萊恩.png" group-title="youtube",youtube [VOD] 【SUB】中方表態反制美國 馮德萊恩訪華沒門？【#新聞大白話】20261223 #中國 #美國 #馮德萊恩
+http://ncncha.cloudns.ch:9977/play?id=Ri6L-MEYIRo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】日本東京房價大跌 CNN爆川普致命要害【#新聞大白話】20261223 #日本 #東京房價 #川普" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】日本東京房價大跌 CNN爆川普致命要害【#新聞大白話】20261223 #日本 #東京房價 #川普.png" group-title="youtube",youtube [VOD] 【SUB】日本東京房價大跌 CNN爆川普致命要害【#新聞大白話】20261223 #日本 #東京房價 #川普
+http://ncncha.cloudns.ch:9977/play?id=hR4L5tqnp1s&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】「前行的人就像光…」凃二姊哽咽喊出「明誠跟瑞傑」逼哭全場！傅崐萁怒轟55刀免死！藍白出手了：推終身不得假釋、警政署長下台！" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】「前行的人就像光…」凃二姊哽咽喊出「明誠跟瑞傑」逼哭全場！傅崐萁怒轟55刀免死！藍白出手了：推終身不得假釋、警政署長下台！.png" group-title="youtube",youtube [VOD] 【全程字幕】「前行的人就像光…」凃二姊哽咽喊出「明誠跟瑞傑」逼哭全場！傅崐萁怒轟55刀免死！藍白出手了：推終身不得假釋、警政署長下台！
+http://ncncha.cloudns.ch:9977/play?id=liTtUaGzAAQ&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】凃明誠父首露面!現身台南高分院遞交聲請書 落淚飆罵"恐龍法官"｜為殺警案上街抗議! 退警痛批"垃圾政府":沒把警察放在眼裡!" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】凃明誠父首露面!現身台南高分院遞交聲請書 落淚飆罵"恐龍法官"｜為殺警案上街抗議! 退警痛批"垃圾政府":沒把警察放在眼裡!.png" group-title="youtube",youtube [VOD] 【全程字幕】凃明誠父首露面!現身台南高分院遞交聲請書 落淚飆罵"恐龍法官"｜為殺警案上街抗議! 退警痛批"垃圾政府":沒把警察放在眼裡!
+http://ncncha.cloudns.ch:9977/play?id=cxkOruvAurA&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】與新總理握手36秒當場翻臉 川普狠拒以色列40億軍援一毛不給 帥化民揭真相 介文汲直言納坦雅胡已經「倒在沙灘上」" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】與新總理握手36秒當場翻臉 川普狠拒以色列40億軍援一毛不給 帥化民揭真相 介文汲直言納坦雅胡已經「倒在沙灘上」.png" group-title="youtube",youtube [VOD] 【全程字幕】與新總理握手36秒當場翻臉 川普狠拒以色列40億軍援一毛不給 帥化民揭真相 介文汲直言納坦雅胡已經「倒在沙灘上」
+http://ncncha.cloudns.ch:9977/play?id=wLa_eP_bNgo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】跨黨派.跨縣市 蔣萬安「戰鬥小內閣」到底想幹嘛? 郭正亮大讚北北桃這招太聰明 介文汲:早看出藍營誰最有希望" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】跨黨派.跨縣市 蔣萬安「戰鬥小內閣」到底想幹嘛? 郭正亮大讚北北桃這招太聰明 介文汲:早看出藍營誰最有希望.png" group-title="youtube",youtube [VOD] 【全程字幕】跨黨派.跨縣市 蔣萬安「戰鬥小內閣」到底想幹嘛? 郭正亮大讚北北桃這招太聰明 介文汲:早看出藍營誰最有希望
+http://ncncha.cloudns.ch:9977/play?id=XV4Ye-SPUwY&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【完整版上集】 川普又拿台積電誇關稅政績　喊美國很快能產全球50%晶片？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版上集】 川普又拿台積電誇關稅政績　喊美國很快能產全球50%晶片？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰.png" group-title="youtube",youtube [VOD] 【完整版上集】 川普又拿台積電誇關稅政績　喊美國很快能產全球50%晶片？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰
+http://ncncha.cloudns.ch:9977/play?id=1jzaiYmg90c&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【完整版下集】黃國昌：在野團結不能卡在少數　與盧秀燕議長先合2028留伏筆？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版下集】黃國昌：在野團結不能卡在少數　與盧秀燕議長先合2028留伏筆？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰.png" group-title="youtube",youtube [VOD] 【完整版下集】黃國昌：在野團結不能卡在少數　與盧秀燕議長先合2028留伏筆？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰
+http://ncncha.cloudns.ch:9977/play?id=t5MyK1LkuWA&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【完整版中集】 2027陸軍事威脅國軍高層大風吹　賴清德備戰棋局兩岸軍事信號？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版中集】 2027陸軍事威脅國軍高層大風吹　賴清德備戰棋局兩岸軍事信號？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰.png" group-title="youtube",youtube [VOD] 【完整版中集】 2027陸軍事威脅國軍高層大風吹　賴清德備戰棋局兩岸軍事信號？#少康戰情室 20261223 #戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰
+http://ncncha.cloudns.ch:9977/play?id=DDUIL10IHbU&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 上演“握手角力”❓特朗普與以色列新任總理首次會面 兩人握手長達35秒❗️特朗普：他看起來很友好🤝 #鳳凰衛視 #以色列 #艾森科特 #特朗普" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 上演“握手角力”❓特朗普與以色列新任總理首次會面 兩人握手長達35秒❗️特朗普：他看起來很友好🤝 #鳳凰衛視 #以色列 #艾森科特 #特朗普.png" group-title="youtube",youtube [VOD] 上演“握手角力”❓特朗普與以色列新任總理首次會面 兩人握手長達35秒❗️特朗普：他看起來很友好🤝 #鳳凰衛視 #以色列 #艾森科特 #特朗普
+http://ncncha.cloudns.ch:9977/play?id=EmQHyAw_h6o&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 伊朗不對稱作戰準備好了?! 中國1300批零件助伊朗復原?! 美軍最脆弱時刻被伊朗抓住?! Iran | 全球線上" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 伊朗不對稱作戰準備好了?! 中國1300批零件助伊朗復原?! 美軍最脆弱時刻被伊朗抓住?! Iran | 全球線上.png" group-title="youtube",youtube [VOD] 伊朗不對稱作戰準備好了?! 中國1300批零件助伊朗復原?! 美軍最脆弱時刻被伊朗抓住?! Iran | 全球線上
+http://ncncha.cloudns.ch:9977/play?id=NuEXHxjxL0k&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 兩條警命換來無期徒刑！家屬心碎司法還剩多少公信？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 兩條警命換來無期徒刑！家屬心碎司法還剩多少公信？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰.png" group-title="youtube",youtube [VOD] 兩條警命換來無期徒刑！家屬心碎司法還剩多少公信？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰
+http://ncncha.cloudns.ch:9977/play?id=GZRdNJH0wsA&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 出海π｜科大訊飛謝雨：AI出海，不是重造產業，而是本地訓練引擎 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 出海π｜科大訊飛謝雨：AI出海，不是重造產業，而是本地訓練引擎 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 出海π｜科大訊飛謝雨：AI出海，不是重造產業，而是本地訓練引擎 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=BWunThOQitM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 又像回到夏天「西部高溫28度」！早晚溫差仍明顯「耶誕節迎寒流」3000m高山易降雪！【#大白話說新聞】#回暖 #天氣變化 #耶誕節 #溫差" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 又像回到夏天「西部高溫28度」！早晚溫差仍明顯「耶誕節迎寒流」3000m高山易降雪！【#大白話說新聞】#回暖 #天氣變化 #耶誕節 #溫差.png" group-title="youtube",youtube [VOD] 又像回到夏天「西部高溫28度」！早晚溫差仍明顯「耶誕節迎寒流」3000m高山易降雪！【#大白話說新聞】#回暖 #天氣變化 #耶誕節 #溫差
+http://ncncha.cloudns.ch:9977/play?id=LscLYJlUUVo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 愛心獎主題曲《如海》MV｜以大愛為水，讓愛心水滴匯流成海 #鳳凰衛視 #第21屆2026愛心獎頒獎典禮" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 愛心獎主題曲《如海》MV｜以大愛為水，讓愛心水滴匯流成海 #鳳凰衛視 #第21屆2026愛心獎頒獎典禮.png" group-title="youtube",youtube [VOD] 愛心獎主題曲《如海》MV｜以大愛為水，讓愛心水滴匯流成海 #鳳凰衛視 #第21屆2026愛心獎頒獎典禮
+http://ncncha.cloudns.ch:9977/play?id=Pll6IipzN5Y&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 時事三對論｜誓把俄烏戰拖到2029？歐洲持久戰全攤牌：耗俄國力、拉攏選民、搶戰後主導！普京反手打能源牌 歐洲守防線還是保民生？郭一鳴：當年德軍打到莫斯科也沒得手！｜20261223 #鳳凰衛視 #粵語" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事三對論｜誓把俄烏戰拖到2029？歐洲持久戰全攤牌：耗俄國力、拉攏選民、搶戰後主導！普京反手打能源牌 歐洲守防線還是保民生？郭一鳴：當年德軍打到莫斯科也沒得手！｜20261223 #鳳凰衛視 #粵語.png" group-title="youtube",youtube [VOD] 時事三對論｜誓把俄烏戰拖到2029？歐洲持久戰全攤牌：耗俄國力、拉攏選民、搶戰後主導！普京反手打能源牌 歐洲守防線還是保民生？郭一鳴：當年德軍打到莫斯科也沒得手！｜20261223 #鳳凰衛視 #粵語
+http://ncncha.cloudns.ch:9977/play?id=wrCXIdxfD2M&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 時事大破解｜香港首個五年規劃出爐後 李家超首次赴京述職！習近平充分肯定、寄語開創新局！外資借港進軍內地、預扣稅可減半：全球都在搶外資 香港手握獨家優勢、如何搶佔先機？｜20261223 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事大破解｜香港首個五年規劃出爐後 李家超首次赴京述職！習近平充分肯定、寄語開創新局！外資借港進軍內地、預扣稅可減半：全球都在搶外資 香港手握獨家優勢、如何搶佔先機？｜20261223 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 時事大破解｜香港首個五年規劃出爐後 李家超首次赴京述職！習近平充分肯定、寄語開創新局！外資借港進軍內地、預扣稅可減半：全球都在搶外資 香港手握獨家優勢、如何搶佔先機？｜20261223 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=eGeaWqw7ujU&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 殺警案判決掀政治海嘯？小水滴.青鳥出征殉職警家屬？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 殺警案判決掀政治海嘯？小水滴.青鳥出征殉職警家屬？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰.png" group-title="youtube",youtube [VOD] 殺警案判決掀政治海嘯？小水滴.青鳥出征殉職警家屬？【#今日精華搶先看】少康戰情室 20261223｜#戴瑋姍 #陳宥丞 #尹乃菁 #吳宗憲 #鍾沛君 #陳偉杰
+http://ncncha.cloudns.ch:9977/play?id=k4Gls5dqH9A&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 特朗普：暫不立即打擊伊朗❗️稱“在軍事上我們正處於史上最強盛的時期” #鳳凰衛視 #伊朗 #艾森科特 #特朗普" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 特朗普：暫不立即打擊伊朗❗️稱“在軍事上我們正處於史上最強盛的時期” #鳳凰衛視 #伊朗 #艾森科特 #特朗普.png" group-title="youtube",youtube [VOD] 特朗普：暫不立即打擊伊朗❗️稱“在軍事上我們正處於史上最強盛的時期” #鳳凰衛視 #伊朗 #艾森科特 #特朗普
+http://ncncha.cloudns.ch:9977/play?id=sYp1DTEGEd0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 美國將軍嗆癱瘓加里寧格勒?! 金融時報鼓吹核威懾失效?! 第一島鏈封鎖中國?! Russia | 全球線上" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 美國將軍嗆癱瘓加里寧格勒?! 金融時報鼓吹核威懾失效?! 第一島鏈封鎖中國?! Russia | 全球線上.png" group-title="youtube",youtube [VOD] 美國將軍嗆癱瘓加里寧格勒?! 金融時報鼓吹核威懾失效?! 第一島鏈封鎖中國?! Russia | 全球線上
+http://ncncha.cloudns.ch:9977/play?id=9V843KBAzVs&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 重創俄軍打擊普欽威望！烏軍國產「火鶴飛彈」3天內狂轟克里米亞大橋！【#大白話說新聞】#俄烏戰爭 #普欽 #澤倫斯基 #克里米亞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 重創俄軍打擊普欽威望！烏軍國產「火鶴飛彈」3天內狂轟克里米亞大橋！【#大白話說新聞】#俄烏戰爭 #普欽 #澤倫斯基 #克里米亞.png" group-title="youtube",youtube [VOD] 重創俄軍打擊普欽威望！烏軍國產「火鶴飛彈」3天內狂轟克里米亞大橋！【#大白話說新聞】#俄烏戰爭 #普欽 #澤倫斯基 #克里米亞
+http://ncncha.cloudns.ch:9977/play?id=3phqRXQXI8M&quality=360p
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1
 http://192.168.10.193:8123/TVOD/3000000001000005308.m3u8?token=itv
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10
